@@ -11,7 +11,7 @@ I'm in the CS + BBA co-op double degree at Waterloo and Laurier. **Open to Summe
 | Project | What it is |
 |---|---|
 | **LLM inference engine** <br><sub>private repository</sub> | C++20 and Apple Metal, built by directing Codex agents. Runs Qwen2.5-7B (4-bit) at 22.3 tokens/s, about 82% of llama.cpp's decode speed. |
-| [**Reaction-wheel balancing cube**](https://github.com/Evc-r/Balancing-Cube-STM32) <br><sub>in progress, with a partner</sub> | A cube that balances on its corner. Porting my Arduino control code to an STM32F411. |
+| [**Reaction-wheel balancing cube**](https://github.com/Evc-r/Balancing-Cube-STM32) <br><sub>in progress, with Evan Chiu</sub> | A cube that balances on its corner. Porting my Arduino control code to an STM32F411. |
 | [**Data centre deal tracker**](https://ashwathram.ca/dc-deal-tracker/site/) | A sourced map of Canada's data centre buildout: 40 projects and 17 deals, every fact quoted. |
 | [**market-sim**](https://github.com/ashwathram-prathap/market-sim) <br><sub>with Caleb Drapeau</sub> | A market-making and options simulator. I write the C++ exchange; Caleb writes the Python strategies. |
 | [**Dibs**](https://dibs.here) | A daily game where each answer can belong to one person worldwide. |
