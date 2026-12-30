@@ -1,21 +1,28 @@
-<a href="https://ashwathram.ca"><img src="assets/banner.svg" alt="Ashwathram Prathap. AI products and low-level systems. CS at Waterloo, business at Laurier." width="100%"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-dark.svg"><img src="assets/head-light.svg" alt="Things I build instead of studying" width="100%"></picture>
 
-<p align="center">
-<a href="https://ashwathram.ca">Website</a> · <a href="https://ashwathram.ca/resume.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/ashwathram-prathap/">LinkedIn</a> · <a href="https://x.com/ashwabuilds">X</a> · <a href="https://www.youtube.com/@ashwa.builds">YouTube</a>
-</p>
+I'm ashwa (ush-va). I study CS at Waterloo and business at Laurier at the same time, which sounded very reasonable when I signed up.
 
-I'm in the CS + BBA co-op double degree at Waterloo and Laurier. **Open to Summer 2027 co-ops** in software, AI, product or finance.
+<a href="https://github.com/Evc-r/Balancing-Cube-STM32"><img src="assets/cube.png" alt="CubeScope showing the cube's live orientation in 3D" width="100%"></a>
 
-### Selected work
+**[Balancing cube](https://github.com/Evc-r/Balancing-Cube-STM32)**<br>
+Evan Chiu and I are teaching a cube to stand on one corner. It isn't there yet. It does know exactly which way it's tipping.
 
-| Project | What it is |
-|---|---|
-| **LLM inference engine** <br><sub>private repository</sub> | C++20 and Apple Metal, built by directing Codex agents. Runs Qwen2.5-7B (4-bit) at 22.3 tokens/s, about 82% of llama.cpp's decode speed. |
-| [**Reaction-wheel balancing cube**](https://github.com/Evc-r/Balancing-Cube-STM32) <br><sub>in progress, with Evan Chiu</sub> | A cube that balances on its corner. Porting my Arduino control code to an STM32F411. |
-| [**Data centre deal tracker**](https://ashwathram.ca/dc-deal-tracker/site/) | A sourced map of Canada's data centre buildout: 40 projects and 17 deals, every fact quoted. |
-| [**market-sim**](https://github.com/ashwathram-prathap/market-sim) <br><sub>with Caleb Drapeau</sub> | A market-making and options simulator. I write the C++ exchange; Caleb writes the Python strategies. |
-| [**Dibs**](https://dibs.here) | A daily game where each answer can belong to one person worldwide. |
+**LLM inference engine** (private for now)<br>
+A 7B model on my MacBook at 22.3 tokens a second, about 82% of llama.cpp. C++ and Metal, built by directing Codex agents.
 
-### Tools
+<a href="https://ashwathram.ca/dc-deal-tracker/site/"><img src="assets/tracker.png" alt="Map of 40 data centre projects in Canada" width="34%" align="right"></a>
 
-<img src="assets/tools.svg" alt="C++, Python, TypeScript, Apple Metal, STM32, Arduino, Cloudflare, Claude Code">
+**[Data centre deal tracker](https://ashwathram.ca/dc-deal-tracker/site/)**<br>
+40 Canadian projects, 17 deals, and a source quote behind every fact. Due diligence, recreationally.
+
+<br clear="both">
+
+**[market-sim](https://github.com/ashwathram-prathap/market-sim)**<br>
+I'm hand-writing a C++ exchange so Caleb Drapeau's Python market makers have somewhere to lose pretend money.
+
+**[Dibs](https://dibs.here)**<br>
+A daily game where every answer can only belong to one person on earth. Yours is probably taken.
+
+Third-degree black belt in taekwondo. Fun at parties, allegedly. Looking for a Summer 2027 co-op in software, AI, product or finance, and yes, happy to circle back.
+
+[ashwathram.ca](https://ashwathram.ca) · [résumé](https://ashwathram.ca/resume.pdf) · [linkedin](https://www.linkedin.com/in/ashwathram-prathap/) · [x](https://x.com/ashwabuilds) · [youtube](https://www.youtube.com/@ashwa.builds)
