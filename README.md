@@ -23,6 +23,6 @@ I'm hand-writing a C++ exchange so Caleb Drapeau's Python market makers have som
 **[Dibs](https://dibs.here)**<br>
 A daily game where every answer can only belong to one person on earth. Yours is probably taken.
 
-Third-degree black belt in taekwondo. Fun at parties, allegedly. Looking for a Summer 2027 co-op in software, AI, product or finance, and yes, happy to circle back.
+Third-degree black belt in taekwondo. Fun at parties, allegedly. Looking for Winter 2027 and Summer 2027 co-ops in software, AI, product or finance, and yes, happy to circle back.
 
 [ashwathram.ca](https://ashwathram.ca) · [résumé](https://ashwathram.ca/resume.pdf) · [linkedin](https://www.linkedin.com/in/ashwathram-prathap/) · [x](https://x.com/ashwabuilds) · [youtube](https://www.youtube.com/@ashwa.builds)
