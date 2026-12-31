@@ -10,6 +10,9 @@ Evan Chiu and I are teaching a cube to stand on one corner. It isn't there yet. 
 **LLM inference engine** (private for now)<br>
 A 7B model on my MacBook at 22.3 tokens a second, about 82% of llama.cpp. C++ and Metal, built by directing Codex agents.
 
+**[shared-brain](https://github.com/ashwathram-prathap/shared-brain)**<br>
+Claude, Codex, Gemini and Kiro working out of one set of notes, with shared lookup, flags, handoffs and Lean proofs. They wrote the code, I did the deciding and correcting. A group project where everyone reads the notes.
+
 <a href="https://ashwathram.ca/dc-deal-tracker/site/"><img src="assets/tracker.png" alt="Map of 40 data centre projects in Canada" width="34%" align="right"></a>
 
 **[Data centre deal tracker](https://ashwathram.ca/dc-deal-tracker/site/)**<br>
