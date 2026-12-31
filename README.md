@@ -7,7 +7,7 @@ I'm ashwa (ush-va). I study CS at Waterloo and business at Laurier at the same t
 **[Balancing cube](https://github.com/Evc-r/Balancing-Cube-STM32)**<br>
 Evan Chiu and I are teaching a cube to stand on one corner. It isn't there yet. It does know exactly which way it's tipping.
 
-**LLM inference engine** (private for now)<br>
+**[LLM inference engine](https://github.com/ashwathram-prathap/metal-llm-engine)**<br>
 A 7B model on my MacBook at 22.3 tokens a second, about 82% of llama.cpp. C++ and Metal, built by directing Codex agents.
 
 **[shared-brain](https://github.com/ashwathram-prathap/shared-brain)**<br>
