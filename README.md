@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-dark.svg"><img src="assets/head-light.svg" alt="Things I build instead of studying" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-dark.svg"><img src="assets/head-light.svg" alt="Ashwathram Prathap" width="100%"></picture>
 
 I'm ashwa (ush-va). I study CS at Waterloo and business at Laurier at the same time, which sounded very reasonable when I signed up.
 
