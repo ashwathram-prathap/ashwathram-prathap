@@ -8,7 +8,7 @@ I'm ashwa (ush-va). I study CS at Waterloo and business at Laurier at the same t
 Evan Chiu and I are teaching a cube to stand on one corner. It isn't there yet. It does know exactly which way it's tipping.
 
 **[LLM inference engine](https://github.com/ashwathram-prathap/metal-llm-engine)**<br>
-A 7B model on my MacBook at 22.3 tokens a second, about 82% of llama.cpp. C++ and Metal, built by directing Codex agents.
+A 4-bit 7B model on my MacBook, writing 22.3 tokens a second once it gets going, about 82% of llama.cpp's decode speed. Long prompts are still slow. C++ and Metal, built by directing Codex agents.
 
 **[shared-brain](https://github.com/ashwathram-prathap/shared-brain)**<br>
 Claude, Codex, Gemini and Kiro working out of one set of notes, with shared lookup, flags, handoffs and Lean proofs. They wrote the code, I did the deciding and correcting. A group project where everyone reads the notes.
@@ -24,7 +24,7 @@ Claude, Codex, Gemini and Kiro working out of one set of notes, with shared look
 I'm hand-writing a C++ exchange so Caleb Drapeau's Python market makers have somewhere to lose pretend money.
 
 **[Dibs](https://dibs.here)**<br>
-A daily game where every answer can only belong to one person on earth. Yours is probably taken.
+A daily game where every answer belongs to one person on earth per night. Yours is probably taken.
 
 Third-degree black belt in taekwondo. Fun at parties, allegedly. Looking for Winter 2027 and Summer 2027 co-ops in software, AI, product or finance, and yes, happy to circle back.
 
