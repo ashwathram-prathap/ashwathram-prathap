@@ -23,6 +23,9 @@ Claude, Codex, Gemini and Kiro working out of one set of notes, with shared look
 **[market-sim](https://github.com/ashwathram-prathap/market-sim)**<br>
 I'm hand-writing a C++ exchange so Caleb Drapeau's Python market makers have somewhere to lose pretend money.
 
+**Study guides**<br>
+Four free study sites I made for classmates, built with AI tools.
+
 **[Dibs](https://dibs.here)**<br>
 A daily game where every answer belongs to one person on earth per night. Yours is probably taken.
 
